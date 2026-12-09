@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="MPI Student Grade Checker cover" width="100%" />
+<img src="MPI-Student-Grade-Checker-cover-rounded.png" alt="MPI Student Grade Checker cover" width="100%" />
 
 # MPI Student Grade Checker
 
